@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">DropThing</string>
+    <string name="share_to_dropthing">Drop with DropThing</string>
+    <string name="nav_unlock">Unlock</string>
+    <string name="nav_quick_drop">Quick Drop</string>
+    <string name="nav_drive">Drive</string>
+    <string name="settings_title">Settings</string>
+    <string name="waking_up_server">Waking up DropThing server… Render free tier can take ~50s on cold start.</string>
+    <string name="copied_to_clipboard">Copied to clipboard</string>
+    <string name="download_saved">Saved to Downloads</string>
+</resources>

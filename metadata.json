@@ -1,0 +1,6 @@
+{
+  "name": "DropThing",
+  "description": "Instant PIN-based file, link, and text transfer between Android and dropthing.cv with Quick Drop 24h spaces, Drive folders, and Share Sheet support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
